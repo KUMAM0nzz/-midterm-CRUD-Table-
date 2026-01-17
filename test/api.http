@@ -1,0 +1,30 @@
+###
+POST http://localhost:3000/api/insurances
+Content-Type: application/json
+
+{
+  "InsuranceID": "INS001",
+  "CompanyName": "ABC Insurance",
+  "Contact": "John Doe",
+  "Email": "john@abc.com",
+  "Phone": "0812345678",
+  "Address": "Bangkok"
+}
+
+###
+GET http://localhost:3000/api/insurances
+
+###
+GET http://localhost:3000/api/insurances/INS001
+
+###
+PATCH http://localhost:3000/api/insurances/INS001
+Content-Type: application/json
+
+{
+  "Phone": "0899999999",
+  "Address": "Chiang Mai"
+}
+
+###
+DELETE http://localhost:3000/api/insurances/INS001
